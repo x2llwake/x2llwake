@@ -1,6 +1,8 @@
 <div align="center"> 
 𝖎𝖓 𝖕𝖗𝖔𝖌𝖗𝖊𝖘𝖘
 
+
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=844eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
    <img width="" height="200" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/d4a01b60-74bc-4789-9959-868f2dff31f9" />
@@ -9,8 +11,9 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="https://github.com/user-attachments/assets/c72359c3-caf6-45a4-8313-5607d692e92f" /> 
-    </td>
+      <img src="https://github.com/user-attachments/assets/8bed1d3d-c78b-40aa-9610-f8d1f7312adb" />
+   
+   </td>
     <td width="50%" valign="top" align="center">
       <img src="https://github.com/user-attachments/assets/350f56d2-7962-4cb2-a043-4f03ef2cf951" />
 
