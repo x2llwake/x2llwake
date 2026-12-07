@@ -3,10 +3,11 @@
 
 
 
+
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="URL_DE_TU_IMAGEN_IZQUIERDA" width="90%">
+      <img src="https://github.com/user-attachments/assets/c72359c3-caf6-45a4-8313-5607d692e92f" /> 
     </td>
     <td width="50%" valign="top" align="center">
       <img src="https://github.com/user-attachments/assets/e68ff2ed-05fc-4b50-81d4-229244a35c34" width="100%"> 
