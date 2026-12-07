@@ -1,9 +1,7 @@
 <div align="center"> 
 𝖎𝖓 𝖕𝖗𝖔𝖌𝖗𝖊𝖘𝖘
 
-
-![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true)
- 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=844eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
    
 
 <table>
