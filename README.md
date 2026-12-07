@@ -1,5 +1,3 @@
- <img width="" height="300" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/355f5691-935f-4a1b-9b3f-cf8fcede9cb6" />  <img width="" height="300" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/40596221-0274-47c3-be1c-c0c47d1c1ac1" />
-
 
 <div align="center"> 
 
@@ -34,7 +32,7 @@
 
 
 </div>
-<img width="1656" height="950" alt="Ochaco Uraraka entre corazones y destellos" src="https://github.com/user-attachments/assets/009525be-aab9-47ef-9dda-8990ed6e0aec" />
+
 
 
   [🍓 ᦓꪻ᥅ꪖ᭙ ᜣꪖᧁꫀ](https://undermoon.straw.page)
