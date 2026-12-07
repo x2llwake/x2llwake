@@ -12,11 +12,13 @@
       <img src="https://github.com/user-attachments/assets/c72359c3-caf6-45a4-8313-5607d692e92f" /> 
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="https://github.com/user-attachments/assets/e68ff2ed-05fc-4b50-81d4-229244a35c34" width="100%"  
+      <img src="https://github.com/user-attachments/assets/350f56d2-7962-4cb2-a043-4f03ef2cf951" />
+
         
       
    
- 
+
+
    
   </tr>
 </table>
