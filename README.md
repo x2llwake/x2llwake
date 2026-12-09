@@ -1,5 +1,5 @@
 <div align="center"> 
-𝖎𝖓 𝖕𝖗𝖔𝖌𝖗𝖊𝖘𝖘
+
 
 
 
@@ -29,9 +29,9 @@
 <details>
 <summary>𝕮𝖑𝖎𝖈𝖐 </summary>
  <div align="center">  
-
+  
 ୨୧ 𝘐 𝘳𝘦𝘢𝘭𝘭𝘺 𝘭𝘪𝘬𝘦 𝘚𝘰𝘯𝘪𝘤—𝘢𝘯𝘥 𝘉𝘭𝘢𝘻𝘦. 𝘠𝘰𝘶’𝘭𝘭 𝘶𝘴𝘶𝘢𝘭𝘭𝘺 𝘧𝘪𝘯𝘥 𝘮𝘦 𝘪𝘯 𝘵𝘩𝘦 𝘚𝘰𝘯𝘪𝘤-𝘳𝘦𝘭𝘢𝘵𝘦𝘥 𝘴𝘱𝘢𝘤𝘦𝘴. 𝘐’𝘮 𝘢𝘭𝘸𝘢𝘺𝘴 𝘰𝘱𝘦𝘯 𝘵𝘰 𝘮𝘢𝘬𝘪𝘯𝘨 𝘧𝘳𝘪𝘦𝘯𝘥𝘴, 𝘣𝘶𝘵 𝘐 𝘥𝘰𝘯’𝘵 𝘴𝘩𝘢𝘳𝘦 𝘱𝘦𝘳𝘴𝘰𝘯𝘢𝘭 𝘪𝘯𝘧𝘰𝘳𝘮𝘢𝘵𝘪𝘰𝘯 𝘰𝘳 𝘴𝘰𝘤𝘪𝘢𝘭 𝘮𝘦𝘥𝘪𝘢 𝘢𝘤𝘤𝘰𝘶𝘯𝘵𝘴—𝘸𝘪𝘵𝘩 𝘵𝘩𝘦 𝘦𝘹𝘤𝘦𝘱𝘵𝘪𝘰𝘯 𝘰𝘧 𝘋𝘪𝘴𝘤𝘰𝘳𝘥 𝘢𝘯𝘥 𝘛𝘦𝘭𝘦𝘨𝘳𝘢𝘮. 𝘐𝘧 𝘺𝘰𝘶 𝘩𝘢𝘷𝘦 𝘢𝘯𝘺 𝘪𝘴𝘴𝘶𝘦𝘴 𝘸𝘪𝘵𝘩 𝘮𝘦, 𝘧𝘦𝘦𝘭 𝘧𝘳𝘦𝘦 𝘵𝘰 𝘩𝘪𝘥𝘦 𝘰𝘳 𝘣𝘭𝘰𝘤𝘬 𝘮𝘦. ⠀⸝⸝⸝⠀
 
- <div align="center">  
+ 
 
- <img width="880" height="880" alt="0LtfpQ5jZnxno_Yokovt5_QuIX8ptl" src="https://github.com/user-attachments/assets/4e1c96b0-c56a-4a64-9ad4-e308b917dde3" />
+ <img width="500" height="500" alt="0LtfpQ5jZnxno_Yokovt5_QuIX8ptl" src="https://github.com/user-attachments/assets/4e1c96b0-c56a-4a64-9ad4-e308b917dde3" />
