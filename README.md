@@ -16,7 +16,6 @@
 
 
 
-   <img width="" height="200" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/d4a01b60-74bc-4789-9959-868f2dff31f9" />
 
 
 <table>
