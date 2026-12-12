@@ -15,7 +15,8 @@
    
    </td>
     <td width="50%" valign="top" align="center">
-      <img src="https://github.com/user-attachments/assets/86297837-acf0-47a7-ac2e-d5ed33f10ce7" />
+      <img src="https://github.com/user-attachments/assets/d0e7ce1a-683e-478d-a1c2-579aee7a94a0" />
+
       
    
 
