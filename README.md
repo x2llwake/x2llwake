@@ -34,4 +34,3 @@
 
  
 
- <img width="500" height="500" alt="0LtfpQ5jZnxno_Yokovt5_QuIX8ptl" src="https://github.com/user-attachments/assets/4e1c96b0-c56a-4a64-9ad4-e308b917dde3" />
