@@ -11,16 +11,13 @@
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="https://github.com/user-attachments/assets/1ae29ae4-f7bc-4796-9307-51c9409582a6" />
-
+      <img src="https://github.com/user-attachments/assets/cc9530df-9f60-4687-ade2-e7eeca86172a" />
    
    </td>
     <td width="50%" valign="top" align="center">
-      <img src="https://github.com/user-attachments/assets/9d33e231-2b2e-4aef-bfb2-404a00b3748c" />
-        
+      <img src="https://github.com/user-attachments/assets/86297837-acf0-47a7-ac2e-d5ed33f10ce7" />
       
    
-
 
 
    
