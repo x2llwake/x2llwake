@@ -16,8 +16,6 @@
 
 
 
-
-
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
@@ -25,7 +23,7 @@
    
    </td>
     <td width="50%" valign="top" align="center">
-      <img src="https://github.com/user-attachments/assets/4f5f7b61-9eb8-44eb-9b1f-a2c1ea3b7595" />
+      <img src="https://github.com/user-attachments/assets/6fd74188-0851-462f-ae49-5b15889156d1" />
 
       
    
