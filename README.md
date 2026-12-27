@@ -3,7 +3,7 @@
 
 
 
-<img width="500" height="628" alt="_" src="https://github.com/user-attachments/assets/8f6b9543-d7ca-489f-90cd-462432e702c2" />
+<img width="200" height="200" alt="_" src="https://github.com/user-attachments/assets/8f6b9543-d7ca-489f-90cd-462432e702c2" />
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=844eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
