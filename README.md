@@ -2,6 +2,7 @@
 <img width="" height="236" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/8054afd8-57f4-40bc-8cc3-0b21c145ce80" />
 
 
+<img width="100" height="100" alt="_ (1)" src="https://github.com/user-attachments/assets/addd202f-66c2-419f-91a2-90ca042cdbfe" />
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=844eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
