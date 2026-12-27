@@ -43,3 +43,9 @@
 <img width="" height="200" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/6a781f0b-363a-4613-bff7-1480ccbea885" />
 
 <img width="" height="250" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/ebcfb7cd-c257-451a-a7f2-13689463616d" />
+
+<img width="100" height="100" alt="thor odinson" src="https://github.com/user-attachments/assets/eaad3797-25eb-4792-a648-d396856adf35" />    
+
+<img width="100" height="" alt="background-remover-53b14f&bar" src="https://github.com/user-attachments/assets/e803b65e-8e94-4f40-9918-2434e4b10a30" />
+
+
