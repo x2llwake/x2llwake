@@ -1,4 +1,3 @@
 in progress...
 
-<img width="1000" height="" alt="Gemini_Generated_Image_e301720f3b94401b-Photoroom" src="https://github.com/user-attachments/assets/035b9121-621b-4011-b538-18661188df46" />
-
+<img width="1672" height="941" alt="Marco barroco con hacha y follaje" src="https://github.com/user-attachments/assets/0c1c36d9-8186-4b40-b257-a734cd51c24f" />
