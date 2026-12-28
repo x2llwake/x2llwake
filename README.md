@@ -1,6 +1,11 @@
-<div align="left"> 
+<div align="right"> 
+<img width="300" height="" alt="Gemini_Generated_Image_58db8268d93cda96-Photoroom" src="https://github.com/user-attachments/assets/45dd649f-cd70-4ecc-af0c-bcbbd3a6accd" />
+
 
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
+
+<div align="left"> 
+
 
 
 <img width="500" height="" alt="Gemini_Generated_Image_952695579a266035-Photoroom" src="https://github.com/user-attachments/assets/bfdfd6e0-63cf-484c-a35c-8a3cf1852cb9" />
@@ -14,7 +19,5 @@
 <div align="right"> 
 
 <img width="500" height="" alt="Gemini_Generated_Image_952695579a266035-Photoroom" src="https://github.com/user-attachments/assets/6f30a775-bfc5-4071-8931-0a31bb4bfedc" />
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
 
