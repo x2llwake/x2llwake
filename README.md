@@ -1,3 +1,3 @@
 in progress...
 
-<img width="1672" height="941" alt="Marco barroco con hacha y follaje" src="https://github.com/user-attachments/assets/0c1c36d9-8186-4b40-b257-a734cd51c24f" />
+<img width="1000" height="" alt="Marco barroco con hacha y follaje" src="https://github.com/user-attachments/assets/0c1c36d9-8186-4b40-b257-a734cd51c24f" />
