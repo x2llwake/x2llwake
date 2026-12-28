@@ -22,9 +22,6 @@
 
 <div align="left"> 
 
-  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3176dssckzznq5chpvdm6wbeteuy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
-  
   <img width="200" height="" alt="Gemini_Generated_Image_eb37f1120ba7b3f2-Photoroom" src="https://github.com/user-attachments/assets/c08e4e90-e5ad-4b2d-ac6f-86864be01e71" />
 
   
