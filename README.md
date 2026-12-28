@@ -1,3 +1,3 @@
 
 
-<img width="1000" height="" alt="Marco medieval ornamentado con guerrero vikingo-Photoroom (1)" src="https://github.com/user-attachments/assets/a977ab20-ff2b-4fac-9aed-5021768ece6a" />
+<img width="100" height="" alt="homeworkdirartifactsmarco_vikingo_texto_transparente" src="https://github.com/user-attachments/assets/f9ca28e6-47bc-4e48-a85d-e2c2baceea88" />
